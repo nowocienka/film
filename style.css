@@ -1,0 +1,253 @@
+html {
+    box-sizing: border-box;
+}
+
+.genresUl {
+    width: max-content !important;
+}
+
+.carouselItem {
+    display: flex !important;
+    flex-wrap: wrap;
+    padding: 20px 5%;
+    justify-content: center;
+}
+
+.main-item-container {
+    width: 18vw;
+    padding: 0 2%;
+}
+
+.item-img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.item-desc {
+    padding: 10px 0;
+    font-weight: 100;
+    text-align: center;
+    height: min-content;
+    line-height:1em;
+    font-size: 1.25em;
+}
+
+.section-title {
+    text-align: center;
+}
+
+.carousel-item-inner {
+    display: flex;
+    justify-content: center;
+    padding: 20px 10%;
+}
+
+.carousel-control-next-icon {
+    filter: invert(100%);
+}
+
+.carousel-control-prev-icon {
+    filter: invert(100%);
+}
+
+#footer {
+    width: 100%;
+    height: 30px;
+    background-color: black;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    z-index: 99;
+}
+
+.link {
+    margin: auto;
+}
+
+.link > a {
+    text-decoration: none;
+    color: white;  
+}
+
+.carousel-caption {
+    overflow: overlay;
+    scrollbar-width: none;
+    line-height: 1.2em;
+    height: 115px;
+}
+
+.item-img:hover {
+    cursor: pointer;
+}
+
+.mainContainer {
+    width: 90%;
+}
+
+.personData {
+    margin: auto;
+    width: 90%;
+    display: flex;
+
+}
+
+.imgCnt {
+    width: 150px;
+    padding: 20px;
+    box-sizing: content-box;
+}
+
+.personInformation {
+    width: 70%;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.biography {
+    margin: auto;
+    width: 90%;
+    padding: 20px;
+}
+
+.biography > p {
+    color: black;
+    line-height: 1.3em;
+    text-align: justify;
+}
+
+.filmDescription {
+    width: 100%;
+    height: 75vh;
+    background-position: center;
+}
+
+.filmDescBg {
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    font-weight: 500;
+}
+
+.filmPosterImg {
+    width: auto;
+    height: 60%;
+}
+
+.infoRow {
+    display: flex;
+    height: 30px;
+    justify-content: space-between;
+}
+
+.companiesRow {
+    display: flex;
+}
+
+.companiesRow > img {
+    width: 40px;
+    height: auto;
+}
+
+.filmPosterCnt {
+    display: flex;
+    align-items: center;
+}
+
+.filmPosterImg {
+    height: 60%;
+}
+
+.filmInformation {
+    margin: auto 0;
+    height: 60%;
+    max-width: 40%;
+    min-width: 300px;
+}
+
+.genres {
+    display: flex;
+}
+
+.genre {
+    padding: 0 0 0 5px;
+}
+
+.filmBottom {
+    display: flex;
+}
+
+.overview {
+    width: 60%;
+    padding: 2% 5%;
+    font-size: 1.5em;
+}
+
+.overviewInfo {
+    width: 40%;
+    padding: 2% 5%;
+}
+
+.overviewInfoRow {
+    padding: 0 0 2% 0;
+}
+
+.companiesRow {
+    padding: 0 0 2% 0;
+}
+
+.companiesRow > img {
+    padding: 0 3% 0 0;
+}
+
+.productionCountriesDesc {
+    font-size: 1.2em;
+}
+
+.productionCompaniesDesc {
+    font-size: 1.2em;
+}
+
+.productionLanguagesSpokenDesc {
+    font-size: 1.2em;
+}
+
+.productionLanguagesDesc {
+    font-size: 1.2em;
+}
+
+.productionLanguagesSpoken {
+    display: flex;
+}
+
+.spokenRow {
+    padding: 0 5px 0 0;
+}
+
+.filmPoster {
+    width: 100px;
+}
+
+.moviemainFilmCnt {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 50px;
+    border-bottom: 1px solid grey;
+
+}
+
+.moviesFilmInfo {
+    width: 90%;
+}
+
+.moviesFilmTitle {
+    text-align: center;
+}
+
+.moviesRating {
+    text-align: center;
+    font-size: 2em;
+    font-weight: 600;
+}
